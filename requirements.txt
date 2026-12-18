@@ -1,0 +1,30 @@
+# Core data science
+numpy
+pandas
+scipy
+scikit-learn
+
+# Machine learning
+xgboost
+lightgbm
+imbalanced-learn
+optuna
+
+# Deep learning (CPU-compatible installation)
+torch
+
+# Visualization and experimentation
+matplotlib
+seaborn
+jupyterlab
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+redis
+httpx
+python-dotenv
