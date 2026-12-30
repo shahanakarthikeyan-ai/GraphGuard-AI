@@ -1,0 +1,204 @@
+{
+    "model_version": "0.2",
+    "model_name": "LightGBM",
+    "best_iteration": 195,
+    "validation_pr_auc": 0.4371505967615607,
+    "best_f1_result": {
+        "threshold": 0.9,
+        "precision": 0.4466059602649007,
+        "recall": 0.9144067796610169,
+        "f1": 0.600111234705228,
+        "false_positive_rate": 0.007038064505940506,
+        "true_positives": 1079,
+        "false_positives": 1337,
+        "false_negatives": 101,
+        "true_negatives": 188630
+    },
+    "threshold_results": [
+        {
+            "threshold": 0.01,
+            "precision": 0.2844713946744002,
+            "recall": 0.9144067796610169,
+            "f1": 0.4339432937864468,
+            "false_positive_rate": 0.014286691899119321,
+            "true_positives": 1079,
+            "false_positives": 2714,
+            "false_negatives": 101,
+            "true_negatives": 187253
+        },
+        {
+            "threshold": 0.05,
+            "precision": 0.33782091421415156,
+            "recall": 0.9144067796610169,
+            "f1": 0.49336991312299955,
+            "false_positive_rate": 0.011133512662725631,
+            "true_positives": 1079,
+            "false_positives": 2115,
+            "false_negatives": 101,
+            "true_negatives": 187852
+        },
+        {
+            "threshold": 0.1,
+            "precision": 0.3937956204379562,
+            "recall": 0.9144067796610169,
+            "f1": 0.5505102040816326,
+            "false_positive_rate": 0.008743623892570815,
+            "true_positives": 1079,
+            "false_positives": 1661,
+            "false_negatives": 101,
+            "true_negatives": 188306
+        },
+        {
+            "threshold": 0.2,
+            "precision": 0.40594431903686984,
+            "recall": 0.9144067796610169,
+            "f1": 0.5622720166753518,
+            "false_positive_rate": 0.00831196997373228,
+            "true_positives": 1079,
+            "false_positives": 1579,
+            "false_negatives": 101,
+            "true_negatives": 188388
+        },
+        {
+            "threshold": 0.3,
+            "precision": 0.4167632290459637,
+            "recall": 0.9144067796610169,
+            "f1": 0.5725656672857522,
+            "false_positive_rate": 0.007948748993246196,
+            "true_positives": 1079,
+            "false_positives": 1510,
+            "false_negatives": 101,
+            "true_negatives": 188457
+        },
+        {
+            "threshold": 0.4,
+            "precision": 0.4354317998385795,
+            "recall": 0.9144067796610169,
+            "f1": 0.5899398578458174,
+            "false_positive_rate": 0.007364436981159885,
+            "true_positives": 1079,
+            "false_positives": 1399,
+            "false_negatives": 101,
+            "true_negatives": 188568
+        },
+        {
+            "threshold": 0.5,
+            "precision": 0.4361358124494745,
+            "recall": 0.9144067796610169,
+            "f1": 0.5905856595511768,
+            "false_positive_rate": 0.007343380692436055,
+            "true_positives": 1079,
+            "false_positives": 1395,
+            "false_negatives": 101,
+            "true_negatives": 188572
+        },
+        {
+            "threshold": 0.6,
+            "precision": 0.4375506893755069,
+            "recall": 0.9144067796610169,
+            "f1": 0.591881513987932,
+            "false_positive_rate": 0.007301268114988393,
+            "true_positives": 1079,
+            "false_positives": 1387,
+            "false_negatives": 101,
+            "true_negatives": 188580
+        },
+        {
+            "threshold": 0.7,
+            "precision": 0.43808363784003246,
+            "recall": 0.9144067796610169,
+            "f1": 0.5923689267087565,
+            "false_positive_rate": 0.00728547589844552,
+            "true_positives": 1079,
+            "false_positives": 1384,
+            "false_negatives": 101,
+            "true_negatives": 188583
+        },
+        {
+            "threshold": 0.8,
+            "precision": 0.44476504534212696,
+            "recall": 0.9144067796610169,
+            "f1": 0.5984470327232391,
+            "false_positive_rate": 0.007090705227750083,
+            "true_positives": 1079,
+            "false_positives": 1347,
+            "false_negatives": 101,
+            "true_negatives": 188620
+        },
+        {
+            "threshold": 0.9,
+            "precision": 0.4466059602649007,
+            "recall": 0.9144067796610169,
+            "f1": 0.600111234705228,
+            "false_positive_rate": 0.007038064505940506,
+            "true_positives": 1079,
+            "false_positives": 1337,
+            "false_negatives": 101,
+            "true_negatives": 188630
+        }
+    ],
+    "feature_importance": [
+        {
+            "feature": "oldbalanceOrg",
+            "importance_gain": 760954870620.2522,
+            "importance_split": 555
+        },
+        {
+            "feature": "amount",
+            "importance_gain": 171813338006.50446,
+            "importance_split": 458
+        },
+        {
+            "feature": "amount_to_orig_balance",
+            "importance_gain": 142872188711.2437,
+            "importance_split": 549
+        },
+        {
+            "feature": "step",
+            "importance_gain": 94361535398.3819,
+            "importance_split": 620
+        },
+        {
+            "feature": "oldbalanceDest",
+            "importance_gain": 28576960648.52057,
+            "importance_split": 85
+        },
+        {
+            "feature": "amount_to_dest_balance",
+            "importance_gain": 14516701591.015503,
+            "importance_split": 375
+        },
+        {
+            "feature": "origin_balance_zero",
+            "importance_gain": 35934943.19921875,
+            "importance_split": 2
+        },
+        {
+            "feature": "destination_balance_zero",
+            "importance_gain": 2066219.5607910156,
+            "importance_split": 7
+        },
+        {
+            "feature": "type",
+            "importance_gain": 1052555.944519043,
+            "importance_split": 79
+        }
+    ],
+    "features": [
+        "step",
+        "type",
+        "amount",
+        "oldbalanceOrg",
+        "oldbalanceDest",
+        "amount_to_orig_balance",
+        "amount_to_dest_balance",
+        "origin_balance_zero",
+        "destination_balance_zero"
+    ],
+    "categorical_features": [
+        "type"
+    ],
+    "scale_pos_weight": 10.0,
+    "training_rows": 6082007,
+    "validation_rows": 191147
+}

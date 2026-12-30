@@ -32,3 +32,8 @@ Thumbs.db
 # Build files
 build/
 dist/
+# Large datasets - keep locally
+data/raw/
+data/processed/*.csv
+data/processed/splits/
+
